@@ -1,0 +1,8 @@
+{
+  "name": "Prabhas Universe",
+  "description": "An ultra-premium cinematic interactive website dedicated to Prabhas's career, movies, and characters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

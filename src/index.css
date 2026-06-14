@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Space+Grotesk:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-theme-base: var(--theme-base);
+  --color-theme-surface: var(--theme-surface);
+  --color-theme-accent: var(--theme-accent);
+  --color-theme-text-primary: var(--theme-text-primary);
+  --color-theme-text-secondary: var(--theme-text-secondary);
+
+  --font-body: var(--theme-font), "Inter", sans-serif;
+  --font-heading: var(--theme-font), "Inter", sans-serif;
+}
+
+@layer base {
+  :root {
+    --theme-base: #050505;
+    --theme-surface: #111111;
+    --theme-accent: #ffffff;
+    --theme-text-primary: #ffffff;
+    --theme-text-secondary: #888888;
+    --theme-font: 'Inter', sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-theme-base);
+    color: var(--color-theme-text-primary);
+    font-family: var(--font-body);
+    transition: background-color 0.8s ease, color 0.8s ease;
+    overflow-x: hidden;
+  }
+}
+
+.theme-transition {
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--theme-base); 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--theme-surface); 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--theme-accent); 
+}
+
+@keyframes rain {
+  from { transform: translateY(-20px); }
+  to { transform: translateY(20px); }
+}
+
+.animate-rain {
+  animation: rain 0.3s linear infinite;
+}
